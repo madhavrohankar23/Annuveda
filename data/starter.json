@@ -1,0 +1,1587 @@
+[
+  {
+    "book": {
+      "slug": "bhagavad_gita",
+      "title": "Bhagavad Gita",
+      "author": "Traditionally attributed to Vyasa",
+      "description": "A dialogue between Arjuna and Krishna on duty, action, and finding steadiness in the midst of uncertainty.",
+      "edition": "The Lord’s Song, 4th edition (1907)",
+      "translator": "Annie Besant",
+      "language": "English",
+      "tradition": "Hindu philosophy",
+      "license": "Public-domain translation in the United States",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
+      "isActive": true
+    },
+    "passages": [
+      {
+        "chapter": 2,
+        "verse": "11",
+        "translatedText": "Thou grievest for those that should not be grieved for, yet speakest words of wisdom. The wise grieve neither for the living nor for the dead.",
+        "originalText": "श्रीभगवानुवाच । अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे । गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥ ११ ॥",
+        "themes": [
+          "wisdom",
+          "impermanence"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwAQc"
+      },
+      {
+        "chapter": 2,
+        "verse": "14",
+        "translatedText": "The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata.",
+        "originalText": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः । आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥ १४ ॥",
+        "themes": [
+          "equanimity",
+          "impermanence"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwAUA"
+      },
+      {
+        "chapter": 2,
+        "verse": "16",
+        "translatedText": "The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.",
+        "originalText": "नासतो विद्यते भावो नाभावो विद्यते सतः । उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥ १६ ॥",
+        "themes": [
+          "impermanence"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwAWQ"
+      },
+      {
+        "chapter": 2,
+        "verse": "20",
+        "translatedText": "He is not born, nor doth he die; nor having been, ceaseth he any more to be; unborn, perpetual, eternal and ancient, he is not slain when the body is slaughtered.",
+        "originalText": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः । अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥ २० ॥",
+        "themes": [
+          "impermanence"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwAbM"
+      },
+      {
+        "chapter": 2,
+        "verse": "38",
+        "translatedText": "Taking as equal pleasure and pain, gain and loss, victory and defeat, gird thee for the battle; thus thou shalt not incur sin.",
+        "originalText": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥ ३८ ॥",
+        "themes": [
+          "equanimity",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwAwI"
+      },
+      {
+        "chapter": 2,
+        "verse": "47",
+        "translatedText": "Thy business is with the action only, never with its fruits; so let not the fruit of action be thy motive, nor be thou to inaction attached.",
+        "originalText": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥ ४७ ॥",
+        "themes": [
+          "duty",
+          "detachment",
+          "fear_of_failure"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwA9g"
+      },
+      {
+        "chapter": 2,
+        "verse": "48",
+        "translatedText": "Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments and balanced evenly in success and failure: equilibrium is called yoga.",
+        "originalText": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥ ४८ ॥",
+        "themes": [
+          "equanimity",
+          "detachment",
+          "fear_of_failure"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwA-k"
+      },
+      {
+        "chapter": 2,
+        "verse": "49",
+        "translatedText": "Far lower than the Yoga of Discrimination is action, O Dhananjaya. Take thou refuge in the Pure Reason; pitiable are they who work for fruit.",
+        "originalText": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय । बुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ॥ ४९ ॥",
+        "themes": [
+          "detachment",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBAA"
+      },
+      {
+        "chapter": 2,
+        "verse": "50",
+        "translatedText": "United to the Pure Reason one abandoneth here both good and evil deeds; therefore cleave thou to yoga; yoga is skill in action.",
+        "originalText": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥ ५० ॥",
+        "themes": [
+          "detachment",
+          "duty",
+          "wisdom"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBBk"
+      },
+      {
+        "chapter": 2,
+        "verse": "56",
+        "translatedText": "He whose mind is free from anxiety amid pains, indifferent amid pleasures, loosed from passion, fear and anger, is called a sage of stable mind.",
+        "originalText": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥ ५६ ॥",
+        "themes": [
+          "equanimity",
+          "fear_of_failure",
+          "desire"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBLw"
+      },
+      {
+        "chapter": 2,
+        "verse": "58",
+        "translatedText": "When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding well poised.",
+        "originalText": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः । इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥ ५८ ॥",
+        "themes": [
+          "self_discipline",
+          "mindfulness"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBPA"
+      },
+      {
+        "chapter": 2,
+        "verse": "62",
+        "translatedText": "Man, musing on the objects of sense, conceiveth an attachment to these; from attachment ariseth desire; from desire anger cometh forth;",
+        "originalText": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ ६२ ॥",
+        "themes": [
+          "desire",
+          "mindfulness",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBUk"
+      },
+      {
+        "chapter": 2,
+        "verse": "63",
+        "translatedText": "From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes.",
+        "originalText": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः । स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥ ६३ ॥",
+        "themes": [
+          "compassion",
+          "desire"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBV4"
+      },
+      {
+        "chapter": 2,
+        "verse": "64",
+        "translatedText": "But the disciplined self, moving among sense-objects with senses free from attraction and repulsion, mastered by the Self, goeth to peace.",
+        "originalText": "रागद्वेषवियुक्तैस्तुं विषयानिन्द्रियैश्चरन् । आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥ ६४ ॥",
+        "themes": [
+          "self_discipline",
+          "desire",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBXU"
+      },
+      {
+        "chapter": 2,
+        "verse": "65",
+        "translatedText": "In that Peace the extinction of all pains ariseth for him, for of him whose heart is peaceful the Reason soon attaineth equilibrium.",
+        "originalText": "प्रसादे सर्वदुःखानां हानिरस्योपजायते । प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥ ६५ ॥",
+        "themes": [
+          "equanimity",
+          "mindfulness"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBYk"
+      },
+      {
+        "chapter": 2,
+        "verse": "70",
+        "translatedText": "He attaineth Peace, into whom all desires flow as rivers flow into the ocean, which is filled with water, but remaineth unmoved—not he who desireth desires.",
+        "originalText": "तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥ ७० ॥",
+        "themes": [
+          "desire",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBfs"
+      },
+      {
+        "chapter": 2,
+        "verse": "71",
+        "translatedText": "Whoso forsaketh all desires and goeth onwards free from yearnings, selfless and without egoism—he goeth to Peace.",
+        "originalText": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥ ७१ ॥",
+        "themes": [
+          "desire",
+          "detachment",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2#mwBgw"
+      },
+      {
+        "chapter": 3,
+        "verse": "5",
+        "translatedText": "Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities born of nature.",
+        "originalText": "न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् । कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥",
+        "themes": [
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwcw"
+      },
+      {
+        "chapter": 3,
+        "verse": "7",
+        "translatedText": "But who, controlling the senses by the mind, O Arjuna, with the organs of action without attachment, performeth yoga by action, he is worthy.",
+        "originalText": "यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन । कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥",
+        "themes": [
+          "duty",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwow"
+      },
+      {
+        "chapter": 3,
+        "verse": "8",
+        "translatedText": "Perform thou right action, for, action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible.",
+        "originalText": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः । शरीरयात्राऽपि च ते न प्रसिध्येदकर्मणः ॥ ८ ॥",
+        "themes": [
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwvg"
+      },
+      {
+        "chapter": 3,
+        "verse": "9",
+        "translatedText": "The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action.",
+        "originalText": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ९ ॥",
+        "themes": [
+          "duty",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mw1g"
+      },
+      {
+        "chapter": 3,
+        "verse": "19",
+        "translatedText": "Therefore, without attachment, constantly perform action which is duty, for, by performing action without attachment, man verily reacheth the Supreme.",
+        "originalText": "तस्मादसक्तः सततं कार्यं कर्म समाचर । असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ १९ ॥",
+        "themes": [
+          "duty",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwAZY"
+      },
+      {
+        "chapter": 3,
+        "verse": "21",
+        "translatedText": "Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go.",
+        "originalText": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ २१ ॥",
+        "themes": [
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwAb0"
+      },
+      {
+        "chapter": 3,
+        "verse": "30",
+        "translatedText": "Surrendering all actions to Me, with thy thoughts resting on the supreme Self, from hope and egoism freed, and of mental fever cured, engage in battle.",
+        "originalText": "मयि सर्वाणि कर्माणि संन्यस्याऽध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥",
+        "themes": [
+          "duty",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwAmk"
+      },
+      {
+        "chapter": 3,
+        "verse": "34",
+        "translatedText": "Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path.",
+        "originalText": "इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ । तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥",
+        "themes": [
+          "desire"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwArA"
+      },
+      {
+        "chapter": 3,
+        "verse": "35",
+        "translatedText": "Better one's own duty, though destitute of merit, than the duty of another, well discharged. Better death in the discharge of one's own duty; the duty of another is full of danger.",
+        "originalText": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥ ३५ ॥",
+        "themes": [
+          "duty",
+          "fear_of_failure"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwAsE"
+      },
+      {
+        "chapter": 3,
+        "verse": "37",
+        "translatedText": "It is desire, it is wrath, begotten by the quality of motion; all-consuming, all-polluting, know thou this as our foe here on earth.",
+        "originalText": "श्रीभगवानुवाच । काम एष क्रोध एष रजोगुणसमुद्भवः । महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥ ३७ ॥",
+        "themes": [
+          "desire",
+          "compassion"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwAwM"
+      },
+      {
+        "chapter": 3,
+        "verse": "41",
+        "translatedText": "Therefore, O best of the Bhâratas, mastering first the senses, do thou slay this thing of sin, destructive of wisdom and knowledge.",
+        "originalText": "तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ । पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम् ॥ ४१ ॥",
+        "themes": [
+          "desire",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3#mwA1k"
+      },
+      {
+        "chapter": 4,
+        "verse": "18",
+        "translatedText": "He who seeth inaction in action, and action in inaction, he is wise among men, he is harmonious, even while performing all action.",
+        "originalText": "कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः । स बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत् ॥ १८ ॥",
+        "themes": [
+          "duty",
+          "effortlessness"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4#mwAXs"
+      },
+      {
+        "chapter": 4,
+        "verse": "19",
+        "translatedText": "Whose works are all free from the moulding of desire, whose actions are burned up by the fire of wisdom, him the wise have called a Sage.",
+        "originalText": "यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः । ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः ॥ १९ ॥",
+        "themes": [
+          "desire",
+          "detachment",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4#mwAYw"
+      },
+      {
+        "chapter": 4,
+        "verse": "20",
+        "translatedText": "Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions.",
+        "originalText": "त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः । कर्मण्यभिप्रवृत्तोऽपि नैव किञ्चित्करोति सः ॥ २० ॥",
+        "themes": [
+          "detachment",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4#mwAZ0"
+      },
+      {
+        "chapter": 4,
+        "verse": "22",
+        "translatedText": "Content with whatsoever he obtaineth without effort, free from the pairs of opposites, without envy, balanced in success and failure, though acting he is not bound.",
+        "originalText": "यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः । समः सिद्धावसिद्धौ च कृत्वाऽपि न निबध्यते ॥ २२ ॥",
+        "themes": [
+          "equanimity",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4#mwAcM"
+      },
+      {
+        "chapter": 4,
+        "verse": "38",
+        "translatedText": "Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the Self in due season.",
+        "originalText": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते । तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥ ३८ ॥",
+        "themes": [
+          "wisdom"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4#mwAwY"
+      },
+      {
+        "chapter": 5,
+        "verse": "10",
+        "translatedText": "He who acteth, placing all actions in the Eternal, abandoning attachment, is unaffected by sin as a lotus leaf by the waters.",
+        "originalText": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ १० ॥",
+        "themes": [
+          "detachment",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mw2A"
+      },
+      {
+        "chapter": 5,
+        "verse": "11",
+        "translatedText": "Yogis, having abandoned attachment, perform action only by the body, by the mind, by the Reason, and even by the senses, for the purification of the self.",
+        "originalText": "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि । योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वाऽऽत्मशुद्धये ॥ ११ ॥",
+        "themes": [
+          "duty",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mw6g"
+      },
+      {
+        "chapter": 5,
+        "verse": "12",
+        "translatedText": "The harmonised man, having abandoned the fruit of action, attaineth to the eternal Peace; the non-harmonised, impelled by desire, attached to fruit, are bound.",
+        "originalText": "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् । अयुक्तः कामकारेण फले सक्तो निबध्यते ॥ १२ ॥",
+        "themes": [
+          "detachment",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mwAQU"
+      },
+      {
+        "chapter": 5,
+        "verse": "18",
+        "translatedText": "Sages look equally on a Brâhmana adorned with learning and humility, a cow, an elephant, and even a dog and an outcaste.",
+        "originalText": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि । शुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥ १८ ॥",
+        "themes": [
+          "wisdom"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mwAXg"
+      },
+      {
+        "chapter": 5,
+        "verse": "20",
+        "translatedText": "With Reason firm, unperplexed, the knower of the Eternal established in the Eternal, neither rejoiceth on obtaining what is pleasant, nor sorroweth on obtaining what is unpleasant.",
+        "originalText": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् । स्थिरबुद्धिरसंमूढो ब्रह्मविद्ब्रह्मणि स्थितः ॥ २० ॥",
+        "themes": [
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mwAaY"
+      },
+      {
+        "chapter": 5,
+        "verse": "22",
+        "translatedText": "The delights that are contact-born, they are verily wombs of pain, for they have beginning and ending, O Kaunteya; not in them may rejoice the wise.",
+        "originalText": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते । आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥ २२ ॥",
+        "themes": [
+          "desire",
+          "impermanence"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mwAdI"
+      },
+      {
+        "chapter": 5,
+        "verse": "23",
+        "translatedText": "He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.",
+        "originalText": "शक्नोतीहैव यः सोढुं प्राक् शरीरविमोक्षणात् । कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥ २३ ॥",
+        "themes": [
+          "desire",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5#mwAeM"
+      },
+      {
+        "chapter": 6,
+        "verse": "5",
+        "translatedText": "Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;",
+        "originalText": "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ ५ ॥",
+        "themes": [
+          "self_discipline",
+          "wisdom"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwcw"
+      },
+      {
+        "chapter": 6,
+        "verse": "6",
+        "translatedText": "The Self is the friend of the self of him in whom the self by the Self is vanquished; but to the unsubdued self the Self verily becometh hostile as an enemy.",
+        "originalText": "बन्धुरात्माऽऽत्मनस्तस्य येनात्मैवात्मना जितः । अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥ ६ ॥",
+        "themes": [
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwig"
+      },
+      {
+        "chapter": 6,
+        "verse": "16",
+        "translatedText": "Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna.",
+        "originalText": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥ १६ ॥",
+        "themes": [
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAWE"
+      },
+      {
+        "chapter": 6,
+        "verse": "17",
+        "translatedText": "Yoga killeth out all pain for him who is regulated in eating and amusement, regulated in performing actions, regulated in sleeping and waking.",
+        "originalText": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥ १७ ॥",
+        "themes": [
+          "equanimity",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAXI"
+      },
+      {
+        "chapter": 6,
+        "verse": "19",
+        "translatedText": "As a lamp in a windless place flickereth not, to such is likened the Yogî of subdued thought, absorbed in the yoga of the Self.",
+        "originalText": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥ १९ ॥",
+        "themes": [
+          "mindfulness"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAZc"
+      },
+      {
+        "chapter": 6,
+        "verse": "26",
+        "translatedText": "As often as the wavering and unsteady mind goeth forth, so often reining it in, let him bring it under the control of the Self.",
+        "originalText": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥ २६ ॥",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAjM"
+      },
+      {
+        "chapter": 6,
+        "verse": "32",
+        "translatedText": "He who, through the likeness of the Self, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî.",
+        "originalText": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । सुखं वा यदि वा दुःखं स योगी परमो मतः ॥ ३२ ॥",
+        "themes": [
+          "compassion"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAqs"
+      },
+      {
+        "chapter": 6,
+        "verse": "34",
+        "translatedText": "For the mind is verily restless, O Krishna; it is impetuous, strong and difficult to bend. I deem it as hard to curb as the wind.",
+        "originalText": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्‌ दृढम् । तस्याऽहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥ ३४ ॥",
+        "themes": [
+          "mindfulness"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAto"
+      },
+      {
+        "chapter": 6,
+        "verse": "35",
+        "translatedText": "Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion.",
+        "originalText": "श्रीभगवानुवाच । असंशयं महाबाहो मनो दुर्निग्रहं चलम् । अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥ ३५ ॥",
+        "themes": [
+          "mindfulness",
+          "self_discipline",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6#mwAvY"
+      },
+      {
+        "chapter": 12,
+        "verse": "13",
+        "translatedText": "He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,",
+        "originalText": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च । निर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥ १३ ॥",
+        "themes": [
+          "compassion",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12#mwARM"
+      },
+      {
+        "chapter": 12,
+        "verse": "15",
+        "translatedText": "He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.",
+        "originalText": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥ १५ ॥",
+        "themes": [
+          "compassion",
+          "fear_of_failure",
+          "equanimity"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12#mwAT0"
+      },
+      {
+        "chapter": 12,
+        "verse": "16",
+        "translatedText": "He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.",
+        "originalText": "अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः । सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः ॥ १६ ॥",
+        "themes": [
+          "equanimity",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12#mwAVA"
+      },
+      {
+        "chapter": 12,
+        "verse": "17",
+        "translatedText": "He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.",
+        "originalText": "यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति । शुभाशुभपरित्यागी भक्तिमान्यः स मे प्रियः ॥ १७ ॥",
+        "themes": [
+          "equanimity",
+          "detachment"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12#mwAWE"
+      },
+      {
+        "chapter": 16,
+        "verse": "1",
+        "translatedText": "Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scriptures, austerity and straightforwardness,",
+        "originalText": "श्रीभगवानुवाच । अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः । दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १ ॥",
+        "themes": [
+          "fear_of_failure",
+          "compassion"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16#mwIA"
+      },
+      {
+        "chapter": 16,
+        "verse": "2",
+        "translatedText": "Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,",
+        "originalText": "अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् । दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥ २ ॥",
+        "themes": [
+          "compassion",
+          "self_discipline"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16#mwMQ"
+      },
+      {
+        "chapter": 16,
+        "verse": "21",
+        "translatedText": "Triple is the gate of this hell, destructive of the self—lust, wrath, and greed; therefore let man renounce these three.",
+        "originalText": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः । कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥ २१ ॥",
+        "themes": [
+          "desire",
+          "compassion"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16#mwAY0"
+      },
+      {
+        "chapter": 18,
+        "verse": "46",
+        "translatedText": "He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection.",
+        "originalText": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥ ४६ ॥",
+        "themes": [
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18#mwA78"
+      },
+      {
+        "chapter": 18,
+        "verse": "47",
+        "translatedText": "Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.",
+        "originalText": "श्रेयान् स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥ ४७ ॥",
+        "themes": [
+          "duty",
+          "fear_of_failure"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18#mwA9Q"
+      },
+      {
+        "chapter": 18,
+        "verse": "48",
+        "translatedText": "Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.",
+        "originalText": "सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥ ४८ ॥",
+        "themes": [
+          "duty",
+          "fear_of_failure"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18#mwA_M"
+      },
+      {
+        "chapter": 18,
+        "verse": "63",
+        "translatedText": "Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.",
+        "originalText": "इति ते ज्ञानमाख्यातं गुह्याद्‌गुह्यतरं मया । विमृश्यैतदशेषेण यथेच्छसि तथा कुरु ॥ ६३ ॥",
+        "themes": [
+          "wisdom",
+          "duty"
+        ],
+        "sourceUrl": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18#mwBS0"
+      }
+    ]
+  },
+  {
+    "book": {
+      "slug": "dhammapada",
+      "title": "Dhammapada",
+      "author": "Attributed to Gautama Buddha",
+      "description": "Verses of the Pāli canon on attention, desire, conduct, and the cultivation of a steady mind.",
+      "edition": "Sacred Books of the East, vol. X, part I (1881)",
+      "translator": "F. Max Müller",
+      "language": "English",
+      "tradition": "Buddhist philosophy",
+      "license": "Public-domain translation in the United States",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/2017",
+      "isActive": true
+    },
+    "passages": [
+      {
+        "chapter": 1,
+        "verse": "1",
+        "section": "The Twin-Verses",
+        "translatedText": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts. If a man speaks or acts with an evil thought, pain follows him, as the wheel follows the foot of the ox that draws the carriage.",
+        "themes": [
+          "wisdom",
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "2",
+        "section": "The Twin-Verses",
+        "translatedText": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts. If a man speaks or acts with a pure thought, happiness follows him, like a shadow that never leaves him.",
+        "themes": [
+          "wisdom",
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "3",
+        "section": "The Twin-Verses",
+        "translatedText": "\"He abused me, he beat me, he defeated me, he robbed me,\"--in those who harbour such thoughts hatred will never cease.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "4",
+        "section": "The Twin-Verses",
+        "translatedText": "\"He abused me, he beat me, he defeated me, he robbed me,\"--in those who do not harbour such thoughts hatred will cease.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "5",
+        "section": "The Twin-Verses",
+        "translatedText": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "6",
+        "section": "The Twin-Verses",
+        "translatedText": "The world does not know that we must all come to an end here;--but those who know it, their quarrels cease at once.",
+        "themes": [
+          "compassion",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "7",
+        "section": "The Twin-Verses",
+        "translatedText": "He who lives looking for pleasures only, his senses uncontrolled, immoderate in his food, idle, and weak, Mara (the tempter) will certainly overthrow him, as the wind throws down a weak tree.",
+        "themes": [
+          "desire"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "8",
+        "section": "The Twin-Verses",
+        "translatedText": "He who lives without looking for pleasures, his senses well controlled, moderate in his food, faithful and strong, him Mara will certainly not overthrow, any more than the wind throws down a rocky mountain.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "11",
+        "section": "The Twin-Verses",
+        "translatedText": "They who imagine truth in untruth, and see untruth in truth, never arrive at truth, but follow vain desires.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 1,
+        "verse": "12",
+        "section": "The Twin-Verses",
+        "translatedText": "They who know truth in truth, and untruth in untruth, arrive at truth, and follow true desires.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": "21",
+        "section": "On Earnestness",
+        "translatedText": "Earnestness is the path of immortality (Nirvana), thoughtlessness the path of death. Those who are in earnest do not die, those who are thoughtless are as if dead already.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": "23",
+        "section": "On Earnestness",
+        "translatedText": "These wise people, meditative, steady, always possessed of strong powers, attain to Nirvana, the highest happiness.",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": "24",
+        "section": "On Earnestness",
+        "translatedText": "If an earnest person has roused himself, if he is not forgetful, if his deeds are pure, if he acts with consideration, if he restrains himself, and lives according to law,--then his glory will increase.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": "25",
+        "section": "On Earnestness",
+        "translatedText": "By rousing himself, by earnestness, by restraint and control, the wise man may make for himself an island which no flood can overwhelm.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": "28",
+        "section": "On Earnestness",
+        "translatedText": "When the learned man drives away vanity by earnestness, he, the wise, climbing the terraced heights of wisdom, looks down upon the fools, serene he looks upon the toiling crowd, as one that stands on a mountain looks down upon them that stand upon the plain.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "33",
+        "section": "Thought",
+        "translatedText": "As a fletcher makes straight his arrow, a wise man makes straight his trembling and unsteady thought, which is difficult to guard, difficult to hold back.",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "34",
+        "section": "Thought",
+        "translatedText": "As a fish taken from his watery home and thrown on dry ground, our thought trembles all over in order to escape the dominion of Mara (the tempter).",
+        "themes": [
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "35",
+        "section": "Thought",
+        "translatedText": "It is good to tame the mind, which is difficult to hold in and flighty, rushing wherever it listeth; a tamed mind brings happiness.",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "36",
+        "section": "Thought",
+        "translatedText": "Let the wise man guard his thoughts, for they are difficult to perceive, very artful, and they rush wherever they list: thoughts well guarded bring happiness.",
+        "themes": [
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "37",
+        "section": "Thought",
+        "translatedText": "Those who bridle their mind which travels far, moves about alone, is without a body, and hides in the chamber (of the heart), will be free from the bonds of Mara (the tempter).",
+        "themes": [
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "38",
+        "section": "Thought",
+        "translatedText": "If a man's thoughts are unsteady, if he does not know the true law, if his peace of mind is troubled, his knowledge will never be perfect.",
+        "themes": [
+          "mindfulness",
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "42",
+        "section": "Thought",
+        "translatedText": "Whatever a hater may do to a hater, or an enemy to an enemy, a wrongly-directed mind will do us greater mischief.",
+        "themes": [
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 3,
+        "verse": "43",
+        "section": "Thought",
+        "translatedText": "Not a mother, not a father will do so much, nor any other relative; a well-directed mind will do us greater service.",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 4,
+        "verse": "50",
+        "section": "Flowers",
+        "translatedText": "Not the perversities of others, not their sins of commission or omission, but his own misdeeds and negligences should a sage take notice of.",
+        "themes": [
+          "self_discipline",
+          "duty"
+        ]
+      },
+      {
+        "chapter": 4,
+        "verse": "54",
+        "section": "Flowers",
+        "translatedText": "The scent of flowers does not travel against the wind, nor (that of) sandal-wood, or of Tagara and Mallika flowers; but the odour of good people travels even against the wind; a good man pervades every place.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 5,
+        "verse": "63",
+        "section": "The Fool",
+        "translatedText": "The fool who knows his foolishness, is wise at least so far. But a fool who thinks himself wise, he is called a fool indeed.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 6,
+        "verse": "76",
+        "section": "The Wise Man (Pandita)",
+        "translatedText": "If you see an intelligent man who tells you where true treasures are to be found, who shows what is to be avoided, and administers reproofs, follow that wise man; it will be better, not worse, for those who follow him.",
+        "themes": [
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 6,
+        "verse": "80",
+        "section": "The Wise Man (Pandita)",
+        "translatedText": "Well-makers lead the water (wherever they like); fletchers bend the arrow; carpenters bend a log of wood; wise people fashion themselves.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 6,
+        "verse": "81",
+        "section": "The Wise Man (Pandita)",
+        "translatedText": "As a solid rock is not shaken by the wind, wise people falter not amidst blame and praise.",
+        "themes": [
+          "equanimity",
+          "fear_of_failure"
+        ]
+      },
+      {
+        "chapter": 6,
+        "verse": "82",
+        "section": "The Wise Man (Pandita)",
+        "translatedText": "Wise people, after they have listened to the laws, become serene, like a deep, smooth, and still lake.",
+        "themes": [
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 6,
+        "verse": "83",
+        "section": "The Wise Man (Pandita)",
+        "translatedText": "Good people walk on whatever befall, the good do not prattle, longing for pleasure; whether touched by happiness or sorrow wise people never appear elated or depressed.",
+        "themes": [
+          "detachment",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 7,
+        "verse": "90",
+        "section": "The Venerable (Arhat)",
+        "translatedText": "There is no suffering for him who has finished his journey, and abandoned grief, who has freed himself on all sides, and thrown off all fetters.",
+        "themes": [
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 7,
+        "verse": "94",
+        "section": "The Venerable (Arhat)",
+        "translatedText": "The gods even envy him whose senses, like horses well broken in by the driver, have been subdued, who is free from pride, and free from appetites.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 8,
+        "verse": "103",
+        "section": "The Thousands",
+        "translatedText": "If one man conquer in battle a thousand times thousand men, and if another conquer himself, he is the greatest of conquerors.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 8,
+        "verse": "104–105",
+        "section": "The Thousands",
+        "translatedText": "One's own self conquered is better than all other people; not even a god, a Gandharva, not Mara with Brahman could change into defeat the victory of a man who has vanquished himself, and always lives under restraint.",
+        "themes": [
+          "self_discipline",
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 9,
+        "verse": "116",
+        "section": "Evil",
+        "translatedText": "If a man would hasten towards the good, he should keep his thought away from evil; if a man does what is good slothfully, his mind delights in evil.",
+        "themes": [
+          "self_discipline",
+          "duty"
+        ]
+      },
+      {
+        "chapter": 10,
+        "verse": "129",
+        "section": "Punishment",
+        "translatedText": "All men tremble at punishment, all men fear death; remember that you are like unto them, and do not kill, nor cause slaughter.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 10,
+        "verse": "130",
+        "section": "Punishment",
+        "translatedText": "All men tremble at punishment, all men love life; remember that thou art like unto them, and do not kill, nor cause slaughter.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 10,
+        "verse": "133",
+        "section": "Punishment",
+        "translatedText": "Do not speak harshly to anybody; those who are spoken to will answer thee in the same way. Angry speech is painful, blows for blows will touch thee.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 12,
+        "verse": "160",
+        "section": "Self",
+        "translatedText": "Self is the lord of self, who else could be the lord? With self well subdued, a man finds a lord such as few can find.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 12,
+        "verse": "165",
+        "section": "Self",
+        "translatedText": "By oneself the evil is done, by oneself one suffers; by oneself evil is left undone, by oneself one is purified. Purity and impurity belong to oneself, no one can purify another.",
+        "themes": [
+          "duty"
+        ]
+      },
+      {
+        "chapter": 13,
+        "verse": "170",
+        "section": "The World",
+        "translatedText": "Look upon the world as a bubble, look upon it as a mirage: the king of death does not see him who thus looks down upon the world.",
+        "themes": [
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 14,
+        "verse": "183",
+        "section": "The Buddha (The Awakened)",
+        "translatedText": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of (all) the Awakened.",
+        "themes": [
+          "duty",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 14,
+        "verse": "184",
+        "section": "The Buddha (The Awakened)",
+        "translatedText": "The Awakened call patience the highest penance, long-suffering the highest Nirvana; for he is not an anchorite (pravragita) who strikes others, he is not an ascetic (sramana) who insults others.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 15,
+        "verse": "197",
+        "section": "Happiness",
+        "translatedText": "Let us live happily then, not hating those who hate us! among men who hate us let us dwell free from hatred!",
+        "themes": [
+          "compassion",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 15,
+        "verse": "200",
+        "section": "Happiness",
+        "translatedText": "Let us live happily then, though we call nothing our own! We shall be like the bright gods, feeding on happiness!",
+        "themes": [
+          "detachment"
+        ]
+      },
+      {
+        "chapter": 15,
+        "verse": "201",
+        "section": "Happiness",
+        "translatedText": "Victory breeds hatred, for the conquered is unhappy. He who has given up both victory and defeat, he, the contented, is happy.",
+        "themes": [
+          "compassion",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 15,
+        "verse": "204",
+        "section": "Happiness",
+        "translatedText": "Health is the greatest of gifts, contentedness the best riches; trust is the best of relationships, Nirvana the highest happiness.",
+        "themes": [
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": "210",
+        "section": "Pleasure",
+        "translatedText": "Let no man ever look for what is pleasant, or what is unpleasant. Not to see what is pleasant is pain, and it is pain to see what is unpleasant.",
+        "themes": [
+          "detachment",
+          "desire",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": "211",
+        "section": "Pleasure",
+        "translatedText": "Let, therefore, no man love anything; loss of the beloved is evil. Those who love nothing and hate nothing, have no fetters.",
+        "themes": [
+          "detachment"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": "212",
+        "section": "Pleasure",
+        "translatedText": "From pleasure comes grief, from pleasure comes fear; he who is free from pleasure knows neither grief nor fear.",
+        "themes": [
+          "detachment",
+          "desire",
+          "fear_of_failure"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": "213",
+        "section": "Pleasure",
+        "translatedText": "From affection comes grief, from affection comes fear; he who is free from affection knows neither grief nor fear.",
+        "themes": [
+          "detachment",
+          "desire",
+          "fear_of_failure"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": "216",
+        "section": "Pleasure",
+        "translatedText": "From greed comes grief, from greed comes fear; he who is free from greed knows neither grief nor fear.",
+        "themes": [
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "221",
+        "section": "Anger",
+        "translatedText": "Let a man leave anger, let him forsake pride, let him overcome all bondage! No sufferings befall the man who is not attached to name and form, and who calls nothing his own.",
+        "themes": [
+          "compassion",
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "222",
+        "section": "Anger",
+        "translatedText": "He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.",
+        "themes": [
+          "compassion",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "223",
+        "section": "Anger",
+        "translatedText": "Let a man overcome anger by love, let him overcome evil by good; let him overcome the greedy by liberality, the liar by truth!",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "224",
+        "section": "Anger",
+        "translatedText": "Speak the truth, do not yield to anger; give, if thou art asked for little; by these three steps thou wilt go near the gods.",
+        "themes": [
+          "compassion"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "227",
+        "section": "Anger",
+        "translatedText": "This is an old saying, O Atula, this is not only of to-day: `They blame him who sits silent, they blame him who speaks much, they also blame him who says little; there is no one on earth who is not blamed.'",
+        "themes": [
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "228",
+        "section": "Anger",
+        "translatedText": "There never was, there never will be, nor is there now, a man who is always blamed, or a man who is always praised.",
+        "themes": [
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 17,
+        "verse": "231",
+        "section": "Anger",
+        "translatedText": "Beware of bodily anger, and control thy body! Leave the sins of the body, and with thy body practise virtue!",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "277",
+        "section": "The Way",
+        "translatedText": "`All created things perish,' he who knows and sees this becomes passive in pain; this is the way to purity.",
+        "themes": [
+          "impermanence",
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "278",
+        "section": "The Way",
+        "translatedText": "`All created things are grief and pain,' he who knows and sees this becomes passive in pain; this is the way that leads to purity.",
+        "themes": [
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "279",
+        "section": "The Way",
+        "translatedText": "`All forms are unreal,' he who knows and sees this becomes passive in pain; this is the way that leads to purity.",
+        "themes": [
+          "wisdom",
+          "detachment"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "281",
+        "section": "The Way",
+        "translatedText": "Watching his speech, well restrained in mind, let a man never commit any wrong with his body! Let a man but keep these three roads of action clear, and he will achieve the way which is taught by the wise.",
+        "themes": [
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "282",
+        "section": "The Way",
+        "translatedText": "Through zeal knowledge is gotten, through lack of zeal knowledge is lost; let a man who knows this double path of gain and loss thus place himself that knowledge may grow.",
+        "themes": [
+          "wisdom",
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 20,
+        "verse": "287",
+        "section": "The Way",
+        "translatedText": "Death comes and carries off that man, praised for his children and flocks, his mind distracted, as a flood carries off a sleeping village.",
+        "themes": [
+          "desire",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 23,
+        "verse": "320",
+        "section": "The Elephant",
+        "translatedText": "Silently shall I endure abuse as the elephant in battle endures the arrow sent from the bow: for the world is ill-natured.",
+        "themes": [
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 23,
+        "verse": "326",
+        "section": "The Elephant",
+        "translatedText": "This mind of mine went formerly wandering about as it liked, as it listed, as it pleased; but I shall now hold it in thoroughly, as the rider who holds the hook holds in the furious elephant.",
+        "themes": [
+          "mindfulness",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "334",
+        "section": "Thirst",
+        "translatedText": "The thirst of a thoughtless man grows like a creeper; he runs from life to life, like a monkey seeking fruit in the forest.",
+        "themes": [
+          "desire",
+          "detachment"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "335",
+        "section": "Thirst",
+        "translatedText": "Whomsoever this fierce thirst overcomes, full of poison, in this world, his sufferings increase like the abounding Birana grass.",
+        "themes": [
+          "desire",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "336",
+        "section": "Thirst",
+        "translatedText": "He who overcomes this fierce thirst, difficult to be conquered in this world, sufferings fall off from him, like water-drops from a lotus leaf.",
+        "themes": [
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "337",
+        "section": "Thirst",
+        "translatedText": "This salutary word I tell you, `Do ye, as many as are here assembled, dig up the root of thirst, as he who wants the sweet-scented Usira root must dig up the Birana grass, that Mara (the tempter) may not crush you again and again, as the stream crushes the reeds.'",
+        "themes": [
+          "desire",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "341",
+        "section": "Thirst",
+        "translatedText": "A creature's pleasures are extravagant and luxurious; sunk in lust and looking for pleasure, men undergo (again and again) birth and decay.",
+        "themes": [
+          "desire"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "348",
+        "section": "Thirst",
+        "translatedText": "Give up what is before, give up what is behind, give up what is in the middle, when thou goest to the other shore of existence; if thy mind is altogether free, thou wilt not again enter into birth and decay.",
+        "themes": [
+          "detachment",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 24,
+        "verse": "354",
+        "section": "Thirst",
+        "translatedText": "The gift of the law exceeds all gifts; the sweetness of the law exceeds all sweetness; the delight in the law exceeds all delights; the extinction of thirst overcomes all pain.",
+        "themes": [
+          "desire"
+        ]
+      }
+    ]
+  },
+  {
+    "book": {
+      "slug": "tao_te_ching",
+      "title": "Tao Te Ching",
+      "author": "Traditionally attributed to Laozi",
+      "description": "A short Chinese classic on the Way, simplicity, and acting without forcing things.",
+      "edition": "The Sacred Books of the East, vol. XXXIX (1891)",
+      "translator": "James Legge",
+      "language": "English",
+      "tradition": "Taoist philosophy",
+      "license": "Public-domain translation in the United States",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/216",
+      "isActive": true
+    },
+    "passages": [
+      {
+        "chapter": 1,
+        "verse": null,
+        "translatedText": "1. The Tao that can be trodden is not the enduring and\nunchanging Tao.  The name that can be named is not the enduring and\nunchanging name.\n\n2. (Conceived of as) having no name, it is the Originator of heaven\nand earth; (conceived of as) having a name, it is the Mother of all\nthings.\n\n3.\n\n   Always without desire we must be found,\n   If its deep mystery we would sound;\n   But if desire always within us be,\n   Its outer fringe is all that we shall see.\n\n4. Under these two aspects, it is really the same; but as development\ntakes place, it receives the different names.  Together we call them\nthe Mystery.  Where the Mystery is the deepest is the gate of all that\nis subtle and wonderful.",
+        "themes": [
+          "effortlessness",
+          "wisdom",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 2,
+        "verse": null,
+        "translatedText": "1. All in the world know the beauty of the beautiful, and in doing\nthis they have (the idea of) what ugliness is; they all know the skill\nof the skilful, and in doing this they have (the idea of) what the\nwant of skill is.\n\n2. So it is that existence and non-existence give birth the one to\n(the idea of) the other; that difficulty and ease produce the one (the\nidea of) the other; that length and shortness fashion out the one the\nfigure of the other; that (the ideas of) height and lowness arise from\nthe contrast of the one with the other; that the musical notes and\ntones become harmonious through the relation of one with another; and\nthat being before and behind give the idea of one following another.\n\n3. Therefore the sage manages affairs without doing anything, and\nconveys his instructions without the use of speech.\n\n4. All things spring up, and there is not one which declines to show\nitself; they grow, and there is no claim made for their ownership;\nthey go through their processes, and there is no expectation (of a\nreward for the results).  The work is accomplished, and there is no\nresting in it (as an achievement).\n\n   The work is done, but how no one can see;\n  'Tis this that makes the power not cease to be.",
+        "themes": [
+          "effortlessness"
+        ]
+      },
+      {
+        "chapter": 8,
+        "verse": null,
+        "translatedText": "1. The highest excellence is like (that of) water.  The excellence\nof water appears in its benefiting all things, and in its occupying,\nwithout striving (to the contrary), the low place which all men\ndislike.  Hence (its way) is near to (that of) the Tao.\n\n2. The excellence of a residence is in (the suitability of) the place;\nthat of the mind is in abysmal stillness; that of associations is in\ntheir being with the virtuous; that of government is in its securing\ngood order; that of (the conduct of) affairs is in its ability; and\nthat of (the initiation of) any movement is in its timeliness.\n\n3. And when (one with the highest excellence) does not wrangle (about\nhis low position), no one finds fault with him.",
+        "themes": [
+          "effortlessness",
+          "compassion",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 9,
+        "verse": null,
+        "translatedText": "1. It is better to leave a vessel unfilled, than to attempt to\ncarry it when it is full.  If you keep feeling a point that has been\nsharpened, the point cannot long preserve its sharpness.\n\n2. When gold and jade fill the hall, their possessor cannot keep them\nsafe.  When wealth and honours lead to arrogancy, this brings its evil\non itself.  When the work is done, and one's name is becoming\ndistinguished, to withdraw into obscurity is the way of Heaven.",
+        "themes": [
+          "detachment",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 13,
+        "verse": null,
+        "translatedText": "1. Favour and disgrace would seem equally to be feared; honour and\ngreat calamity, to be regarded as personal conditions (of the same\nkind).\n\n2. What is meant by speaking thus of favour and disgrace?  Disgrace is\nbeing in a low position (after the enjoyment of favour).  The getting\nthat (favour) leads to the apprehension (of losing it), and the losing\nit leads to the fear of (still greater calamity):--this is what is\nmeant by saying that favour and disgrace would seem equally to be\nfeared.\n\nAnd what is meant by saying that honour and great calamity are to be\n(similarly) regarded as personal conditions?  What makes me liable to\ngreat calamity is my having the body (which I call myself); if I had\nnot the body, what great calamity could come to me?\n\n3. Therefore he who would administer the kingdom, honouring it as he\nhonours his own person, may be employed to govern it, and he who would\nadminister it with the love which he bears to his own person may be\nentrusted with it.",
+        "themes": [
+          "fear_of_failure",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 15,
+        "verse": null,
+        "translatedText": "1. The skilful masters (of the Tao) in old times, with a subtle\nand exquisite penetration, comprehended its mysteries, and were deep\n(also) so as to elude men's knowledge.  As they were thus beyond men's\nknowledge, I will make an effort to describe of what sort they\nappeared to be.\n\n2. Shrinking looked they like those who wade through a stream in\nwinter; irresolute like those who are afraid of all around them; grave\nlike a guest (in awe of his host); evanescent like ice that is melting\naway; unpretentious like wood that has not been fashioned into\nanything; vacant like a valley, and dull like muddy water.\n\n3. Who can (make) the muddy water (clear)?  Let it be still, and it\nwill gradually become clear.  Who can secure the condition of rest?\nLet movement go on, and the condition of rest will gradually arise.\n\n4. They who preserve this method of the Tao do not wish to be full (of\nthemselves).  It is through their not being full of themselves that\nthey can afford to seem worn and not appear new and complete.",
+        "themes": [
+          "equanimity",
+          "mindfulness"
+        ]
+      },
+      {
+        "chapter": 16,
+        "verse": null,
+        "translatedText": "1. The (state of) vacancy should be brought to the utmost degree,\nand that of stillness guarded with unwearying vigour.  All things\nalike go through their processes of activity, and (then) we see them\nreturn (to their original state).  When things (in the vegetable\nworld) have displayed their luxuriant growth, we see each of them\nreturn to its root.  This returning to their root is what we call the\nstate of stillness; and that stillness may be called a reporting that\nthey have fulfilled their appointed end.\n\n2. The report of that fulfilment is the regular, unchanging rule.  To\nknow that unchanging rule is to be intelligent; not to know it leads\nto wild movements and evil issues.  The knowledge of that unchanging\nrule produces a (grand) capacity and forbearance, and that capacity\nand forbearance lead to a community (of feeling with all things).\nFrom this community of feeling comes a kingliness of character; and he\nwho is king-like goes on to be heaven-like.  In that likeness to\nheaven he possesses the Tao.  Possessed of the Tao, he endures long;\nand to the end of his bodily life, is exempt from all danger of decay.",
+        "themes": [
+          "mindfulness",
+          "impermanence"
+        ]
+      },
+      {
+        "chapter": 22,
+        "verse": null,
+        "translatedText": "1. The partial becomes complete; the crooked, straight; the empty,\nfull; the worn out, new.  He whose (desires) are few gets them; he\nwhose (desires) are many goes astray.\n\n2. Therefore the sage holds in his embrace the one thing (of\nhumility), and manifests it to all the world.  He is free from\nself-display, and therefore he shines; from self-assertion, and\ntherefore he is distinguished; from self-boasting, and therefore his\nmerit is acknowledged; from self-complacency, and therefore he\nacquires superiority.  It is because he is thus free from striving\nthat therefore no one in the world is able to strive with him.\n\n3. That saying of the ancients that 'the partial becomes complete' was\nnot vainly spoken:--all real completion is comprehended under it.",
+        "themes": [
+          "effortlessness",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 33,
+        "verse": null,
+        "translatedText": "1. He who knows other men is discerning; he who knows himself is\nintelligent.  He who overcomes others is strong; he who overcomes\nhimself is mighty.  He who is satisfied with his lot is rich; he who\ngoes on acting with energy has a (firm) will.\n\n2. He who does not fail in the requirements of his position, continues\nlong; he who dies and yet does not perish, has longevity.",
+        "themes": [
+          "wisdom",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 37,
+        "verse": null,
+        "translatedText": "1. The Tao in its regular course does nothing (for the sake of\ndoing it), and so there is nothing which it does not do.\n\n2. If princes and kings were able to maintain it, all things would of\nthemselves be transformed by them.\n\n3. If this transformation became to me an object of desire, I would\nexpress the desire by the nameless simplicity.\n\n   Simplicity without a name\n   Is free from all external aim.\n   With no desire, at rest and still,\n   All things go right as of their will.",
+        "themes": [
+          "effortlessness",
+          "desire"
+        ]
+      },
+      {
+        "chapter": 43,
+        "verse": null,
+        "translatedText": "1. The softest thing in the world dashes against and overcomes the\nhardest; that which has no (substantial) existence enters where there\nis no crevice.  I know hereby what advantage belongs to doing nothing\n(with a purpose).\n\n2. There are few in the world who attain to the teaching without\nwords, and the advantage arising from non-action.",
+        "themes": [
+          "effortlessness"
+        ]
+      },
+      {
+        "chapter": 46,
+        "verse": null,
+        "translatedText": "1. When the Tao prevails in the world, they send back their swift\nhorses to (draw) the dung-carts.  When the Tao is disregarded in the\nworld, the war-horses breed in the border lands.\n\n2. There is no guilt greater than to sanction ambition; no calamity\ngreater than to be discontented with one's lot; no fault greater than\nthe wish to be getting.  Therefore the sufficiency of contentment is\nan enduring and unchanging sufficiency.",
+        "themes": [
+          "desire",
+          "detachment"
+        ]
+      },
+      {
+        "chapter": 48,
+        "verse": null,
+        "translatedText": "1. He who devotes himself to learning (seeks) from day to day to\nincrease (his knowledge); he who devotes himself to the Tao (seeks)\nfrom day to day to diminish (his doing).\n\n2. He diminishes it and again diminishes it, till he arrives at doing\nnothing (on purpose).  Having arrived at this point of non-action,\nthere is nothing which he does not do.\n\n3. He who gets as his own all under heaven does so by giving himself\nno trouble (with that end).  If one take trouble (with that end), he\nis not equal to getting as his own all under heaven.",
+        "themes": [
+          "effortlessness",
+          "wisdom"
+        ]
+      },
+      {
+        "chapter": 63,
+        "verse": null,
+        "translatedText": "1. (It is the way of the Tao) to act without (thinking of) acting;\nto conduct affairs without (feeling the) trouble of them; to taste\nwithout discerning any flavour; to consider what is small as great,\nand a few as many; and to recompense injury with kindness.\n\n2. (The master of it) anticipates things that are difficult while they\nare easy, and does things that would become great while they are\nsmall.  All difficult things in the world are sure to arise from a\nprevious state in which they were easy, and all great things from one\nin which they were small.  Therefore the sage, while he never does\nwhat is great, is able on that account to accomplish the greatest\nthings.\n\n3. He who lightly promises is sure to keep but little faith; he who is\ncontinually thinking things easy is sure to find them difficult.\nTherefore the sage sees difficulty even in what seems easy, and so\nnever has any difficulties.",
+        "themes": [
+          "effortlessness",
+          "duty",
+          "compassion",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 64,
+        "verse": null,
+        "translatedText": "1. That which is at rest is easily kept hold of; before a thing\nhas given indications of its presence, it is easy to take measures\nagainst it; that which is brittle is easily broken; that which is very\nsmall is easily dispersed.  Action should be taken before a thing has\nmade its appearance; order should be secured before disorder has\nbegun.\n\n2. The tree which fills the arms grew from the tiniest sprout; the\ntower of nine storeys rose from a (small) heap of earth; the journey\nof a thousand li commenced with a single step.\n\n3. He who acts (with an ulterior purpose) does harm; he who takes hold\nof a thing (in the same way) loses his hold.  The sage does not act\n(so), and therefore does no harm; he does not lay hold (so), and\ntherefore does not lose his hold.  (But) people in their conduct of\naffairs are constantly ruining them when they are on the eve of\nsuccess.  If they were careful at the end, as (they should be) at the\nbeginning, they would not so ruin them.\n\n4. Therefore the sage desires what (other men) do not desire, and does\nnot prize things difficult to get; he learns what (other men) do not\nlearn, and turns back to what the multitude of men have passed by.\nThus he helps the natural development of all things, and does not dare\nto act (with an ulterior purpose of his own).",
+        "themes": [
+          "effortlessness",
+          "duty",
+          "fear_of_failure",
+          "self_discipline"
+        ]
+      },
+      {
+        "chapter": 76,
+        "verse": null,
+        "translatedText": "1. Man at his birth is supple and weak; at his death, firm and\nstrong.  (So it is with) all things.  Trees and plants, in their early\ngrowth, are soft and brittle; at their death, dry and withered.\n\n2. Thus it is that firmness and strength are the concomitants of\ndeath; softness and weakness, the concomitants of life.\n\n3. Hence he who (relies on) the strength of his forces does not\nconquer; and a tree which is strong will fill the out-stretched arms,\n(and thereby invites the feller.)\n\n4. Therefore the place of what is firm and strong is below, and that\nof what is soft and weak is above.",
+        "themes": [
+          "impermanence",
+          "effortlessness"
+        ]
+      },
+      {
+        "chapter": 78,
+        "verse": null,
+        "translatedText": "1. There is nothing in the world more soft and weak than water,\nand yet for attacking things that are firm and strong there is nothing\nthat can take precedence of it;--for there is nothing (so effectual)\nfor which it can be changed.\n\n2. Every one in the world knows that the soft overcomes the hard, and\nthe weak the strong, but no one is able to carry it out in practice.\n\n3.\n\n   Therefore a sage has said,\n  'He who accepts his state's reproach,\n     Is hailed therefore its altars' lord;\n   To him who bears men's direful woes\n     They all the name of King accord.'\n\n4. Words that are strictly true seem to be paradoxical.",
+        "themes": [
+          "effortlessness",
+          "equanimity"
+        ]
+      },
+      {
+        "chapter": 81,
+        "verse": null,
+        "translatedText": "1. Sincere words are not fine; fine words are not sincere.  Those\nwho are skilled (in the Tao) do not dispute (about it); the\ndisputatious are not skilled in it.  Those who know (the Tao) are not\nextensively learned; the extensively learned do not know it.\n\n2. The sage does not accumulate (for himself).  The more that he\nexpends for others, the more does he possess of his own; the more that\nhe gives to others, the more does he have himself.\n\n3. With all the sharpness of the Way of Heaven, it injures not; with\nall the doing in the way of the sage he does not strive.",
+        "themes": [
+          "wisdom",
+          "compassion"
+        ]
+      }
+    ]
+  }
+]

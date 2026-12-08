@@ -1,0 +1,10 @@
+node_modules/
+.anuvada-local/
+client/dist/
+.env
+.env.*
+!.env.example
+*.log
+.vercel/
+coverage/
+test-results/

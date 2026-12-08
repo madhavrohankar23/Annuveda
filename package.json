@@ -1,0 +1,32 @@
+{
+  "name": "anuvada",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup-local.mjs",
+    "setup:ai": "node scripts/setup-local-ai.mjs",
+    "dev": "concurrently -k -n API,WEB \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "seed": "npm run seed -w server --",
+    "index:atlas": "npm run index:atlas -w server",
+    "admin:grant": "npm run admin:grant -w server --",
+    "test": "npm run test -w server",
+    "evaluate": "npm run evaluate -w server --",
+    "check:browser": "node scripts/preview-check.mjs",
+    "check:ai": "node scripts/check-live-ai.mjs",
+    "configure:vercel": "node scripts/configure-vercel.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "concurrently": "^9.2.1"
+  }
+}
