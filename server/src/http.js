@@ -1,6 +1,6 @@
 import jwt from 'jsonwebtoken'
 import { z } from 'zod'
-import { config } from './config.js'
+import { config, isAllowedBrowserOrigin } from './config.js'
 import { Session, User } from './models.js'
 
 export class HttpError extends Error {
@@ -57,7 +57,7 @@ export function administrator(req, res, next) {
 export function ensureOrigin(req, res, next) {
   if (['GET', 'OPTIONS', 'HEAD'].includes(req.method)) return next()
   const origin = req.get('origin')
-  if ((origin && ![config.CLIENT_URL, config.PUBLIC_ORIGIN].includes(origin))
+  if ((origin && !isAllowedBrowserOrigin(origin))
     || (!origin && req.get('sec-fetch-site') === 'cross-site')) {
     throw new HttpError(403, 'origin_rejected', 'This request did not originate from Anuvada.')
   }

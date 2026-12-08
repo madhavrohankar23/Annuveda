@@ -193,6 +193,11 @@ select { border:1px solid var(--line-dark); padding:9px 11px; border-radius:4px;
 .auth-content > p:not(.eyebrow),.auth-links { color:var(--muted) }
 .auth-content form { margin-top:23px }
 .auth-content form .btn { margin-top:4px }
+.auth-password-field { position:relative }
+.stack .auth-password-field input { padding-right:48px }
+.auth-password-field .icon-btn { position:absolute; right:4px; bottom:3px; width:37px; height:37px }
+.auth-notice { margin-top:14px; color:var(--green-text) }
+.auth-content input[aria-invalid=true] { border-color:var(--warning) }
 .auth-links { border-top:1px solid var(--line); margin-top:22px; padding-top:13px; font-size:13px }
 .auth-links a,.policy a { color:var(--green-text); text-decoration:underline; text-underline-offset:3px }
 .auth-links > a,.policy a { display:inline-flex; margin-top:6px; gap:5px; align-items:center }

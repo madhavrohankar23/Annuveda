@@ -57,6 +57,19 @@ function readConfig() {
   return config
 }
 export const config = readConfig()
+const browserOrigins = new Set([config.CLIENT_URL, config.PUBLIC_ORIGIN])
+const loopbackHosts = ['localhost', '127.0.0.1', '[::1]']
+if (config.NODE_ENV !== 'production') {
+  for (const origin of [...browserOrigins]) {
+    const url = new URL(origin)
+    if (!loopbackHosts.includes(url.hostname)) continue
+    for (const host of loopbackHosts) {
+      url.hostname = host
+      browserOrigins.add(url.origin)
+    }
+  }
+}
+export const isAllowedBrowserOrigin = origin => browserOrigins.has(origin)
 export const localEmbeddingModel = 'nomic-embed-text-v1.5.Q4_K_M'
 export const localEmbeddingDimensions = 768
 export const hasGemini = config.AI_PROVIDER === 'gemini' && Boolean(config.GEMINI_API_KEY)

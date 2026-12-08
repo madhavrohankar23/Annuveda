@@ -17,7 +17,14 @@ const dummy = bcrypt.hashSync('anuvada-bcrypt-timing-placeholder', 12)
 export const authRoutes = Router()
 authRoutes.post('/register', limiter, async (req, res) => {
   const data = checked(credentials.extend({ name }), req.body)
-  const user = await User.create({ email: data.email, name: data.name, passwordHash: await bcrypt.hash(data.password, 12) })
+  const passwordHash = await bcrypt.hash(data.password, 12)
+  let user
+  try {
+    user = await User.create({ email: data.email, name: data.name, passwordHash })
+  } catch (error) {
+    if (error.code !== 11000) throw error
+    throw new HttpError(409, 'already_exists', 'An account already uses this email address. Sign in to continue.')
+  }
   await signIn(res, user)
   res.status(201).json({ user: shapeUser(user) })
 })

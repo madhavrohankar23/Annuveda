@@ -22,6 +22,7 @@
     "test": "npm run test -w server",
     "evaluate": "npm run evaluate -w server --",
     "check:browser": "node scripts/preview-check.mjs",
+    "check:auth": "node scripts/check-auth.mjs",
     "check:ai": "node scripts/check-live-ai.mjs",
     "configure:vercel": "node scripts/configure-vercel.mjs"
   },

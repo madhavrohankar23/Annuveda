@@ -78,13 +78,19 @@ test('guest, CSRF, and protected endpoints restrict access', async () => {
   assert.equal((await call('/bookmarks')).status, 401)
   assert.equal((await call('/admin/books')).status, 401)
   assert.equal((await call('/auth/logout', { method: 'POST', headers: { Origin: 'https://elsewhere.invalid' } })).status, 403)
+  assert.equal((await call('/auth/logout', { method: 'POST', headers: { Origin: 'http://127.0.0.1:5174' } })).status, 403)
   assert.equal((await call('/auth/logout', { method: 'POST', headers: { 'X-Anuvada-Request': '0' } })).status, 403)
+  const localOrigin = 'http://127.0.0.1:5173'
+  const loopback = await call('/auth/logout', { method: 'POST', headers: { Origin: localOrigin } })
+  assert.equal(loopback.status, 204)
+  assert.equal(loopback.headers.get('access-control-allow-origin'), localOrigin)
 })
 test('register, hash passwords, revoke sessions on logout, validate login, and protect roles', async () => {
-  const result = await call('/auth/register', { method: 'POST', body: { name: 'Sample Reader', email: 'reader@example.test', password } })
+  const result = await call('/auth/register', { method: 'POST', body: { name: 'Sample Reader', email: ' Reader@Example.Test ', password } })
   assert.equal(result.status, 201, JSON.stringify(result.data))
   assert.match(result.headers.get('set-cookie'), /HttpOnly.*SameSite=Lax/)
   cookie = result.cookie
+  assert.equal(result.data.user.email, 'reader@example.test')
   assert.equal(result.data.user.role, 'reader')
   assert.equal(result.data.user.passwordHash, undefined)
   const user = await User.findOne({ email: 'reader@example.test' }).select('+passwordHash').lean()
@@ -93,7 +99,12 @@ test('register, hash passwords, revoke sessions on logout, validate login, and p
   assert.equal((await call('/auth/login', { method: 'POST', body: { email: user.email, password: 'wrong password' } })).status, 401)
   assert.equal((await call('/auth/logout', { method: 'POST', session: cookie })).status, 204)
   assert.equal((await call('/auth/me', { session: cookie })).data.user, null)
-  cookie = (await call('/auth/login', { method: 'POST', body: { email: user.email, password } })).cookie
+  const duplicate = await call('/auth/register', { method: 'POST', body: { name: 'Sample Reader', email: user.email, password } })
+  assert.equal(duplicate.status, 409)
+  assert.match(duplicate.data.error.message, /Sign in to continue/)
+  const login = await call('/auth/login', { method: 'POST', body: { email: ' ' + user.email.toUpperCase() + ' ', password } })
+  assert.equal(login.status, 200)
+  cookie = login.cookie
   outsider = (await call('/auth/register', { method: 'POST', body: { name: 'Other Reader', email: 'other@example.test', password } })).cookie
   admin = (await call('/auth/register', { method: 'POST', body: { name: 'Administrator', email: 'admin@example.test', password } })).cookie
   await User.updateOne({ email: 'admin@example.test' }, { role: 'admin' })

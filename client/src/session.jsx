@@ -36,7 +36,8 @@ export function SessionProvider({ children }) {
   }, [health?.aiProvider, health?.generationReady, health?.activeEmbeddings?.indexed, health?.activeEmbeddings?.total])
   useEffect(() => {
     const controller = new AbortController()
-    api('/auth/me', { signal: controller.signal }).then(result => setUser(result.user))
+    const sessionSignal = AbortSignal.any([controller.signal, AbortSignal.timeout(15000)])
+    api('/auth/me', { signal: sessionSignal }).then(result => setUser(result.user))
       .catch(() => {}).finally(() => { if (!controller.signal.aborted) setLoading(false) })
     api('/books', { signal: controller.signal }).then(result => setBooks(result.books)).catch(() => {})
     api('/health', { signal: controller.signal }).then(setHealth).catch(() => {})

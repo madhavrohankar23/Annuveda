@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, Bookmark, LogOut, Search, Trash2 } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Bookmark, Eye, EyeOff, LogOut, Search, Trash2 } from 'lucide-react'
 import ReactMarkdown from 'react-markdown'
 import { api } from '../api'
 import { Alert, Drawer, Empty, Fade, label, PassageCard } from '../components'
@@ -15,33 +15,83 @@ export function AuthPage({ signup = false }) {
   const location = useLocation()
   const navigate = useNavigate()
   const next = nextPath(location)
-  const [form, setForm] = useState({ name: '', email: '', password: '' })
   const [busy, setBusy] = useState(false)
-  const [error, setError] = useState('')
+  const [error, setError] = useState(null)
+  const [showPassword, setShowPassword] = useState(false)
   const draft = { question: location.state?.question }
   if (user && !loading) return <Navigate to={next} state={draft} replace />
   async function submit(event) {
     event.preventDefault()
-    setBusy(true); setError('')
-    const body = signup ? form : { email: form.email, password: form.password }
+    if (busy || loading) return
+    const form = event.currentTarget
+    const values = new FormData(form)
+    const name = values.get('name')?.trim()
+    const email = values.get('email').trim()
+    const password = values.get('password')
+    function showFieldError(field, message) {
+      setError({ field, message })
+      form.elements.namedItem(field).focus()
+    }
+    if (signup && (name.length < 2 || name.length > 80)) return showFieldError('name', 'Enter a name between 2 and 80 characters.')
+    if (!email || email.length > 254 || form.elements.namedItem('email').validity.typeMismatch) {
+      return showFieldError('email', 'Enter a valid email address.')
+    }
+    if (!password || (signup && password.length < 10)) {
+      return showFieldError('password', signup ? 'Use at least 10 characters for your password.' : 'Enter your password.')
+    }
+    if (new TextEncoder().encode(password).length > 72) {
+      return showFieldError('password', 'Your password is too long. Use fewer characters.')
+    }
+    setBusy(true)
+    setError(null)
+    const signal = AbortSignal.timeout(45000)
+    let account
     try {
-      const result = await api(signup ? '/auth/register' : '/auth/login', { method: 'POST', body })
-      setUser(result.user)
-      navigate(next, { replace: true, state: draft })
-    } catch (error) { setError(error.message) }
-    finally { setBusy(false) }
+      const result = await api(signup ? '/auth/register' : '/auth/login', {
+        method: 'POST', body: signup ? { name, email, password } : { email, password }, signal,
+      })
+      account = result.user
+      const { user: signedIn } = await api('/auth/me', { signal })
+      if (signedIn?.id !== account?.id || !signedIn) {
+        throw new Error('Your browser could not keep you signed in. Allow cookies for Anuvada and try again.')
+      }
+      setUser(signedIn)
+    } catch (failure) {
+      if (signup && account) {
+        navigate('/signin', {
+          replace: true,
+          state: { ...draft, next, email, notice: 'Your account was created. Sign in to continue.' },
+        })
+      } else if (failure.code === 'already_exists') {
+        showFieldError('email', failure.message)
+      } else {
+        const networkError = failure instanceof TypeError || failure.name === 'TimeoutError'
+        setError({ message: networkError ? 'Anuvada could not be reached. Try again in a moment.' : failure.message })
+      }
+    } finally { setBusy(false) }
   }
-  const bind = key => ({ value: form[key], onChange: event => setForm({ ...form, [key]: event.target.value }) })
+  function invalid(field) {
+    return error?.field === field ? { 'aria-invalid': true, 'aria-describedby': 'auth-form-error' } : {}
+  }
   return <main id="main" className="site-width auth-page"><Fade className="auth-layout">
     <div className="auth-art"><img src="/shitao.jpg" alt="" /><div><span className="eyebrow">YOUR READING ROOM</span><p>A place to return to.</p></div></div>
     <div className="auth-content"><p className="eyebrow">{signup ? 'CREATE ACCOUNT' : 'WELCOME BACK'}</p><h1>{signup ? 'Create your account.' : 'Sign in.'}</h1>
       <p>{signup ? 'Keep a private reading history and save the passages you want to revisit.' : 'Continue a conversation or revisit a saved passage.'}</p>
-      <form className="stack" onSubmit={submit}>
-        {signup && <label>Name<input required autoComplete="name" minLength={2} maxLength={80} {...bind('name')} /></label>}
-        <label>Email<input required type="email" autoComplete="email" maxLength={254} {...bind('email')} /></label>
-        <label>Password<input required type="password" autoComplete={signup ? 'new-password' : 'current-password'} minLength={signup ? 10 : 1} maxLength={72} {...bind('password')} /></label>
-        {signup && <small>Use at least 10 characters.</small>}
-        <Alert>{error}</Alert>
+      {location.state?.notice && <p className="auth-notice" role="status">{location.state.notice}</p>}
+      <form className="stack" noValidate onSubmit={submit} onInput={() => error && setError(null)}>
+        {signup && <label>Name<input name="name" required autoComplete="name" {...invalid('name')} /></label>}
+        <label>Email<input name="email" required type="email" autoComplete="username" autoCapitalize="none" spellCheck={false}
+          defaultValue={location.state?.email || ''} {...invalid('email')} /></label>
+        <div className="auth-password-field">
+          <label>Password<input name="password" required type={showPassword ? 'text' : 'password'}
+            autoComplete={signup ? 'new-password' : 'current-password'} spellCheck={false}
+            aria-describedby={signup ? 'auth-password-hint' : undefined} {...invalid('password')} /></label>
+          <button type="button" className="icon-btn" aria-label={showPassword ? 'Hide password' : 'Show password'} onClick={() => setShowPassword(visible => !visible)}>
+            {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
+          </button>
+        </div>
+        {signup && <small id="auth-password-hint">Use at least 10 characters.</small>}
+        {error && <p id="auth-form-error" className="alert" role="alert">{error.message}</p>}
         <button className="btn primary" type="submit" disabled={busy || loading}>{busy ? 'Please wait…' : signup ? 'Create account' : 'Sign in'} <ArrowRight size={16} /></button>
       </form>
       <div className="auth-links"><p>{signup ? 'Already have an account?' : 'New to Anuvada?'} <Link to={signup ? '/signin' : '/signup'} state={{ ...draft, next }}>{signup ? 'Sign in' : 'Create an account'}</Link></p>

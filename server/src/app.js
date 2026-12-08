@@ -6,7 +6,7 @@ import rateLimit from 'express-rate-limit'
 import { fileURLToPath } from 'node:url'
 import { existsSync } from 'node:fs'
 import mongoose from 'mongoose'
-import { config, embeddingVersion, hasAI } from './config.js'
+import { config, embeddingVersion, hasAI, isAllowedBrowserOrigin } from './config.js'
 import { checkLocalRuntime } from './local-provider.js'
 import { Book, Passage } from './models.js'
 import { handleError, HttpError, identify, ensureOrigin } from './http.js'
@@ -30,7 +30,7 @@ export function createApp({ provider, vectorSearch } = {}) {
     strictTransportSecurity: config.NODE_ENV === 'production' ? undefined : false,
   }))
   app.use('/api', cors({
-    origin: (origin, done) => done(null, Boolean(origin && [config.CLIENT_URL, config.PUBLIC_ORIGIN].includes(origin))),
+    origin: (origin, done) => done(null, isAllowedBrowserOrigin(origin)),
     credentials: true,
   }))
   app.use('/api', (req, res, next) => { res.set('Cache-Control', 'no-store'); next() })
