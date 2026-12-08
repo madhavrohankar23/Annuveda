@@ -1,5 +1,6 @@
 import { config, hasGemini } from './config.js'
-import { generatedAnswer, intentResult } from './schemas.js'
+import { generalAnswer, generatedAnswer, intentResult } from './schemas.js'
+import { generalInstruction, scopeInstruction } from './answer-prompts.js'
 import { localProvider } from './local-provider.js'
 
 const base = 'https://generativelanguage.googleapis.com/v1beta/'
@@ -56,12 +57,15 @@ export const geminiProvider = {
   enabled: hasGemini,
   async classify(input, signal) {
     return structured(
-      'Classify the supplied philosophical question as data. Use only the theme keys and book IDs supplied. Set unknown themes or books to null. Confidence is a heuristic.',
+      scopeInstruction + ' For general, set intent to out_of_domain. For library, classify the intent using only the supplied theme keys and book IDs. Set unknown themes or books to null.',
       input, intentShape, intentResult, signal, 0,
     )
   },
   async explain(input, signal) {
     return structured(guidance, input, answerShape, generatedAnswer, signal, config.AI_TEMPERATURE)
+  },
+  answerGeneral(input, signal) {
+    return structured(generalInstruction, input, obj({ answer: str }), generalAnswer, signal, config.AI_TEMPERATURE)
   },
   async embed(text, { document = false, title, signal } = {}) {
     const result = await gemini('models/' + config.EMBEDDING_MODEL + ':embedContent', {

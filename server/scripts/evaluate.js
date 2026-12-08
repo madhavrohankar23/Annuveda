@@ -31,7 +31,9 @@ try {
       precision: fixture.relevant ? k ? ids.slice(0, k).filter(id => fixture.relevant.includes(id)).length / k : 0 : null,
       exactQuotes: answer.sources.filter(source => sourceText.get(source.passageId) === source.quote).length,
       validCitations: citations.filter(id => ids.includes(id) && sourceText.has(id)).length,
-      unsupportedCorrect: fixture.reason ? answer.reason === fixture.reason && !answer.sources.length && !answer.explanation : null,
+      unsupportedCorrect: fixture.reason ? !answer.sources.length && (live && fixture.generalAnswer
+        ? answer.libraryReason === fixture.reason && answer.retrievalStatus === 'general_answer' && Boolean(answer.explanation)
+        : answer.reason === fixture.reason && !answer.explanation) : null,
       durationMs,
     })
   }

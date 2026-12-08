@@ -22,6 +22,10 @@ const provider = {
   get enabled() { return generation !== 'disabled' },
   async embed() { return [0.06, 0.4, 0.3] },
   async classify() { throw new Error('classifier unavailable') },
+  async answerGeneral() {
+    if (generation === 'failed') throw new Error('provider offline')
+    return { answer: 'Paris is the capital of France.' }
+  },
   async explain({ evidence }) {
     if (generation === 'failed') throw new Error('provider offline')
     const seen = new Set()
@@ -169,6 +173,39 @@ test('retrieval-only generation failure, invalid citations, and successful retry
   await call('/chat/conversations/' + retried.conversationId, { session: cookie, method: 'DELETE' })
   assert.equal((await call('/bookmarks', { session: cookie })).data.bookmarks.length, 0)
   generation = 'disabled'
+})
+test('retries an unavailable general answer and restores the original question and answer together', async () => {
+  const question = 'What is the capital of France?'
+  generation = 'failed'
+  const failed = (await ask(question, {}, cookie)).data
+  assert.equal(failed.reason, 'provider_unavailable')
+  generation = 'enabled'
+  const options = { conversationId: failed.conversationId, retryMessageId: failed.messageId }
+  const reply = (await ask(question, options, cookie)).data
+  assert.equal(reply.messageId, failed.messageId)
+  assert.equal(reply.retrievalStatus, 'general_answer')
+  assert.equal(reply.retrievalMode, 'none')
+  assert.deepEqual(reply.sources, [])
+  assert.deepEqual(reply.citedPassageIds, [])
+  generation = 'failed'
+  assert.deepEqual((await ask(question, options, cookie)).data, reply)
+  const history = await call('/chat/conversations/' + failed.conversationId, { session: cookie })
+  assert.deepEqual(history.data.messages.map(item => item.content), [question, 'Paris is the capital of France.'])
+  generation = 'disabled'
+})
+test('unrelated search hits cannot become sources for a general answer', async () => {
+  const { getGuidance } = await import('../src/guidance.js')
+  const reply = await getGuidance({ query: 'Explain wisdom in the Gita.', bookIds: [] }, {
+    provider: {
+      enabled: true, embed: provider.embed,
+      explain: async () => ({ supported: false, interpretations: [], reflection: null, followUps: [] }),
+      answerGeneral: async ({ selectedBooks }) => ({ answer: 'A general overview of ' + selectedBooks.join(', ') }),
+    }, vectorSearch,
+  })
+  assert.equal(reply.retrievalStatus, 'general_answer')
+  assert.equal(reply.explanation, 'A general overview of Bhagavad Gita')
+  assert.deepEqual(reply.sources, [])
+  assert.deepEqual(reply.citedPassageIds, [])
 })
 test('bookmark a verified passage, prevent duplicate and foreign deletions, and remove it', async () => {
   const body = { passageId: 'bhagavad_gita:2:47' }

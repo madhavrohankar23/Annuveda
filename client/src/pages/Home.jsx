@@ -38,7 +38,7 @@ export function Home() {
       {!books.length && <Link className="btn secondary" to="/library">Open the library <ArrowRight size={15} /></Link>}
     </section>
     <section className="home-section home-method" id="method">
-      <div className="section-heading"><div><p className="eyebrow">HOW IT WORKS</p><h2>From question<br />to passage.</h2></div><p>Every answer starts with a traceable edition. You can go straight to the source whenever you want to read more.</p></div>
+      <div className="section-heading"><div><p className="eyebrow">HOW IT WORKS</p><h2>From question<br />to passage.</h2></div><p>Ask about any book. When a library passage informs the answer, you can open the edition and read it for yourself.</p></div>
       <div className="method-grid">
         <div><Compass size={23} /><h3>Ask a question</h3><p>Start with a dilemma, a philosophical idea, or a verse you already know.</p></div>
         <div><BookOpen size={23} /><h3>Read the passage</h3><p>Explore relevant excerpts with their translators, chapter and verse references, and source links.</p></div>

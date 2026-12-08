@@ -39,7 +39,7 @@ function SourcePanel({ turn, active, select, close }) {
         <summary onClick={event => { event.preventDefault(); select(active === source.passageId ? null : source.passageId) }}><span className="source-number">{i + 1}</span><span>{source.book}<small>{source.verse ? 'Chapter ' + source.chapter + ', verse ' + source.verse : 'Chapter ' + source.chapter}</small></span></summary>
         <PassageCard source={source} small />
       </details>)}
-    </> : <div className="source-empty"><FileText size={23} strokeWidth={1.25} /><p>Passages and edition details will appear here after a search.</p><Link to="/library">Browse the library <ArrowUpRight size={13} /></Link></div>}
+    </> : <div className="source-empty"><FileText size={23} strokeWidth={1.25} /><p>{turn?.retrievalStatus === 'general_answer' ? 'This answer draws on general knowledge. It has no library citations.' : 'Passages and edition details will appear here after a search.'}</p><Link to="/library">Browse the library <ArrowUpRight size={13} /></Link></div>}
   </div>
 }
 function Citations({ ids, turn, choose }) {
@@ -49,16 +49,21 @@ function Citations({ ids, turn, choose }) {
 function Turn({ turn, choose, useQuestion, onRetry, busy, isGuest }) {
   const { setNotice } = useSession()
   const [copied, setCopied] = useState(false)
+  const general = turn.retrievalStatus === 'general_answer'
   async function copy() {
     const citations = turn.sources.map(source => source.sourceReference + ' — ' + source.translator + '\n' + source.quote + '\n' + source.sourceUrl)
     try {
-      await navigator.clipboard.writeText([turn.query, ...citations, turn.explanation, turn.practicalReflection].filter(Boolean).join('\n\n'))
+      await navigator.clipboard.writeText([turn.query, ...citations, general && 'General answer (no library citations)', turn.explanation, turn.practicalReflection].filter(Boolean).join('\n\n'))
       setCopied(true)
     } catch { setNotice('Clipboard access is unavailable.') }
   }
-  const canRetry = ['provider_unavailable', 'citation_rejected', 'not_supported'].includes(turn.reason)
+  const canRetry = ['provider_unavailable', 'generation_disabled', 'citation_rejected', 'not_supported', 'out_of_domain', 'no_passages', 'source_unavailable'].includes(turn.reason)
   return <article className="reading-turn">
     <div className="question-note"><span className="eyebrow">YOUR QUESTION</span><h2>{turn.query}</h2></div>
+    {general && <section className="interpretation" aria-label="General answer"><h3>General answer</h3>
+      <ReactMarkdown skipHtml unwrapDisallowed allowedElements={['p', 'em', 'strong', 'ul', 'ol', 'li', 'br', 'pre', 'code']}>{turn.explanation}</ReactMarkdown>
+      <small className="muted">From general knowledge · No library citations</small>
+    </section>}
     {turn.sources.length > 0 && <section className="turn-sources" aria-label="Source passages"><div className="turn-heading"><span className="eyebrow">FROM THE COLLECTION</span><button className="text-btn" type="button" onClick={() => choose(turn, turn.sources[0].passageId)}>Source notes <PanelRight size={14} /></button></div>
       {turn.sources.map(source => <PassageCard source={source} key={source.passageId} />)}
     </section>}
@@ -71,10 +76,10 @@ function Turn({ turn, choose, useQuestion, onRetry, busy, isGuest }) {
       {turn.reflection && <div className="reflection"><h3>Practical reflection</h3><ReactMarkdown skipHtml allowedElements={['p', 'em', 'strong', 'ul', 'ol', 'li', 'br']}>{turn.reflection.text}</ReactMarkdown>
         <Citations ids={turn.reflection.citations} turn={turn} choose={choose} /></div>}
     </section>}
-    {turn.notice && <div className="result-notice"><p className="eyebrow">{turn.retrievalStatus === 'retrieval_only' ? 'PASSAGES ONLY' : 'INSUFFICIENT CONTEXT'}</p><p>{turn.notice}</p>
-      {canRetry && <button type="button" className="text-btn" disabled={busy} onClick={() => onRetry(turn)}><RotateCw size={14} /> Retry interpretation</button>}
+    {turn.notice && <div className="result-notice"><p className="eyebrow">{turn.retrievalStatus === 'retrieval_only' ? 'PASSAGES ONLY' : 'READING NOTE'}</p><p>{turn.notice}</p>
+      {canRetry && <button type="button" className="text-btn" disabled={busy} onClick={() => onRetry(turn)}><RotateCw size={14} /> Retry question</button>}
     </div>}
-    <div className="turn-actions"><span>{intentText[turn.intent]}{modeText[turn.retrievalMode] && ' · ' + modeText[turn.retrievalMode]}</span>
+    <div className="turn-actions"><span>{!general && intentText[turn.intent]}{modeText[turn.retrievalMode] && ' · ' + modeText[turn.retrievalMode]}</span>
       <div>{(turn.sources.length > 0 || turn.explanation) && <button className="icon-btn" type="button" onClick={copy} aria-label={copied ? 'Response copied' : 'Copy response'} title={copied ? 'Copied' : 'Copy response'}>{copied ? <Check size={17} /> : <Copy size={17} />}</button>}
         {turn.retrievalStatus === 'grounded' && (turn.messageId ? <SaveButton turn={turn} /> : isGuest && <Link to="/signin" className="text-btn">Sign in to save future explanations</Link>)}
       </div>
@@ -210,7 +215,7 @@ export function Workspace() {
   function fill(value) { setQuestion(value); setFailed(null); input.current?.focus() }
   async function submit(payload, guestRetryKey) {
     if (request.current || loading || authLoading) return
-    if (payload.query.trim().length < 3) { setPageError('Enter a question with at least 3 characters.'); return }
+    if (!payload.query.trim()) { setPageError('Enter a question.'); return }
     if (!user && health?.guestEnabled === false) {
       navigate('/signin', { state: { next: askLink({ book: bookIds[0], passage: anchor }), question: payload.query } })
       return
@@ -283,13 +288,13 @@ export function Workspace() {
             <div className="room-emblem"><BookOpen size={26} strokeWidth={1.2} /></div>
             <p className="eyebrow">{draftTitle || 'ANUVADA READING ROOM'}</p>
             <h1>{draftTitle ? 'Read with a question.' : 'What’s on your mind?'}</h1>
-            <p>Ask about a dilemma, an idea, or a verse. We’ll begin with the text itself.</p>
+            <p>Ask about any book, an everyday dilemma, or something you’re curious about.</p>
             <div className="room-suggestions">{(draftTitle ? ['What does ' + draftTitle + ' say about desire?', 'What does ' + draftTitle + ' say about self-discipline?'] : questionPrompts).map(value =>
               <button type="button" key={value} onClick={() => fill(value)}>{value}<ArrowUpRight size={15} /></button>)}</div>
           </Fade>}
           {loading && <div className="room-loading" role="status"><span className="spinner" /> Opening your conversation…</div>}
           {turns.map(turn => <Turn key={turn.messageId || turn.localKey} turn={turn} choose={choose} useQuestion={fill} onRetry={retry} busy={Boolean(pending)} isGuest={!user} />)}
-          {pending && <div className="room-loading" role="status"><span className="spinner" /> Consulting the collection…</div>}
+          {pending && <div className="room-loading" role="status"><span className="spinner" /> Preparing your answer…</div>}
         </div>
       </div>
       <div className="composer-area">
@@ -298,13 +303,13 @@ export function Workspace() {
           {failed && pageError && <button type="button" className="text-btn retry" onClick={() => submit(failed)}><RotateCw size={14} /> Retry question</button>}
           <form className="composer" onSubmit={event => { event.preventDefault(); void send() }}>
             {anchor && <div className="anchor"><span>{anchor.replaceAll('_', ' ').replace(':', ' · ')}</span><button type="button" className="icon-btn" onClick={() => setAnchor('')} aria-label="Remove passage filter"><X size={14} /></button></div>}
-            <textarea ref={input} aria-label="Ask a philosophical question" placeholder="Ask a philosophical question…" value={question} rows={2} maxLength={1800}
+            <textarea ref={input} aria-label="Ask a question" placeholder="Ask a question or name a book…" value={question} rows={2} maxLength={1800}
               onChange={event => setQuestion(event.target.value)} onKeyDown={event => {
                 if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); if (!pending && question.trim()) void send() }
               }} />
             <div className="composer-controls">
-              <details className="book-picker"><summary><BookOpen size={15} />{bookIds.length === 1 ? books.find(book => book.slug === bookIds[0])?.title || label(bookIds[0]) : bookIds.length ? bookIds.length + ' texts selected' : 'Choose a text'}</summary>
-                <div className="book-options"><p>Choose sources. Select two or more for a comparison.</p>
+              <details className="book-picker"><summary><BookOpen size={15} />{bookIds.length === 1 ? books.find(book => book.slug === bookIds[0])?.title || label(bookIds[0]) : bookIds.length ? bookIds.length + ' texts selected' : 'Any book'}</summary>
+                <div className="book-options"><p>Type any title in your question, or select library texts to search.</p>
                   <button type="button" className="text-btn" onClick={() => { setBookIds([]); setAnchor('') }}>Clear selected texts</button>
                   {books.map(book => <label key={book.slug}><input type="checkbox" checked={bookIds.includes(book.slug)} onChange={event => toggleBook(book.slug, event.target.checked)} />{book.title}</label>)}
                 </div>

@@ -30,7 +30,7 @@ export const passage = z.strictObject({
   sourceUrl: safeUrl.optional(),
 })
 export const query = z.strictObject({
-  query: z.string().trim().min(3).max(1800).transform(value => value.normalize('NFC').replace(/\s+/gu, ' ')),
+  query: z.string().trim().min(1).max(1800).transform(value => value.normalize('NFC').replace(/\s+/gu, ' ')),
   conversationId: id.optional(), bookIds: z.array(slug).max(3).default([]), passageId: passageId.optional(),
   requestId: z.uuid().optional(), language: language.optional(),
 })
@@ -40,6 +40,7 @@ export const intentResult = z.strictObject({
   requestedBook: slug.nullable(), comparisonRequested: z.boolean(), confidence: z.number().min(0).max(1),
 })
 const answerText = z.string().trim().min(1).max(1800)
+export const generalAnswer = z.strictObject({ answer: z.string().trim().min(1).max(6000) })
 export const generatedAnswer = z.strictObject({
   supported: z.boolean(),
   interpretations: z.array(z.strictObject({

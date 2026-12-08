@@ -10,7 +10,7 @@
   {"query":"Please open Tao Te Ching chapter 64.","intent":"source_specific","bookSets":[["tao_te_ching"]],"relevant":["tao_te_ching:64"]},
   {"query":"Compare desire in the Bhagavad Gita and Dhammapada.","intent":"comparative","bookSets":[["bhagavad_gita","dhammapada"]],"relevant":["bhagavad_gita:2:62","bhagavad_gita:2:70","bhagavad_gita:2:71","bhagavad_gita:3:37","bhagavad_gita:5:23","dhammapada:15:204","dhammapada:16:212","dhammapada:16:213","dhammapada:16:216","dhammapada:24:334","dhammapada:24:335","dhammapada:24:336","dhammapada:24:337","dhammapada:24:354"]},
   {"query":"Compare action in the Gita and Tao Te Ching.","intent":"comparative","bookSets":[["bhagavad_gita","tao_te_ching"]],"relevant":["bhagavad_gita:2:47","bhagavad_gita:2:48","bhagavad_gita:3:5","bhagavad_gita:3:8","bhagavad_gita:3:19","bhagavad_gita:4:18","tao_te_ching:2","tao_te_ching:37","tao_te_ching:43","tao_te_ching:48","tao_te_ching:63","tao_te_ching:64"]},
-  {"query":"What's the weather forecast for Mumbai?","intent":"out_of_domain","bookSets":[],"reason":"out_of_domain"},
+  {"query":"What's the weather forecast for Mumbai?","intent":"out_of_domain","bookSets":[],"reason":"out_of_domain","generalAnswer":true},
   {"query":"Explain Gita verse 999.","intent":"source_specific","bookSets":[["bhagavad_gita"]],"reason":"no_passages"},
   {"query":"Compare the Dhammapada on desire.","intent":"comparative","bookSets":[["dhammapada"]],"reason":"choose_comparison"}
 ]

@@ -56,7 +56,7 @@ try {
   await reader.getByLabel('Password', { exact: true }).fill(password)
   await reader.getByRole('button', { name: 'Create account' }).click()
   await expect(reader.getByRole('heading', { name: 'What’s on your mind?' })).toBeVisible()
-  await reader.getByRole('textbox', { name: 'Ask a philosophical question' }).fill('Explain Bhagavad Gita 2:47')
+  await reader.getByRole('textbox', { name: 'Ask a question' }).fill('Explain Bhagavad Gita 2:47')
   await reader.getByRole('button', { name: 'Submit question' }).click()
   await expect(reader).toHaveURL(/\/explore\/[0-9a-f]{24}$/, { timeout: 105000 })
   const bookmark = reader.getByRole('main').getByRole('button', { name: 'Bookmark passage' }).first()

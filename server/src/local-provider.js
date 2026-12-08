@@ -1,8 +1,12 @@
 import { z } from 'zod'
 import { config, localEmbeddingDimensions } from './config.js'
+import { generalInstruction, scopeInstruction } from './answer-prompts.js'
+import { generalAnswer } from './schemas.js'
+import { topics } from './topics.js'
 
 const languageNames = { en: 'English', hi: 'Hindi', es: 'Spanish', fr: 'French' }
 const prose = /^[^"“”«»「」『』<>\[\]\r\n0-9]*$/u
+const scopeResult = z.strictObject({ subject: z.string(), scope: z.enum(['general', 'library']) })
 
 async function localRequest(port, path, payload, signal) {
   const deadline = AbortSignal.timeout(config.AI_TIMEOUT_MS)
@@ -21,6 +25,42 @@ async function localRequest(port, path, payload, signal) {
 
 export const localProvider = {
   enabled: true,
+  async classify({ question, availableBooks, selectedBooks, ruleIntent }, signal) {
+    const library = availableBooks.map(book => book.title)
+    const example = (question, subject, scope) => [
+      { role: 'user', content: JSON.stringify({ library, question }) },
+      { role: 'assistant', content: JSON.stringify({ subject, scope }) },
+    ]
+    const result = await localRequest(config.LOCAL_CHAT_PORT, '/v1/chat/completions', {
+      messages: [
+        { role: 'system', content: scopeInstruction + ' First copy the specific title or author asked about into subject, exactly as written. Prefer an unlisted title if several are named. Use an empty string if none is requested.' },
+        ...example('How is loyalty shown in The Odyssey?', 'The Odyssey', 'general'),
+        ...example('How do I approach a difficult decision?', '', 'library'),
+        { role: 'user', content: JSON.stringify({ library, question, selectedBooks }) },
+      ],
+      response_format: { type: 'json_object', schema: z.toJSONSchema(scopeResult, { target: 'draft-7' }) },
+      temperature: 0, max_tokens: 100,
+    }, signal)
+    const { subject, scope } = scopeResult.parse(JSON.parse(result.choices[0].message.content))
+    const name = subject.trim().toLowerCase()
+    const themeName = Object.values(topics).some(({ terms, label }) => label.toLowerCase() === name || name.match(terms)?.[0] === name)
+    const unlisted = name && !themeName && question.toLowerCase().includes(name)
+      && !availableBooks.some(book => [book.title, book.author].some(value => value?.toLowerCase().includes(name)))
+    const libraryIntent = ruleIntent.intent === 'out_of_domain' ? 'problem_oriented' : ruleIntent.intent
+    const libraryTopic = ruleIntent.requestedBook || ruleIntent.primaryTheme
+      || /\b(?:philosoph\w*|ethic\w*|moral\w*|virtue|purpose|meaning of life|dilemma|advice|struggling|what should i do)\b/iu.test(question)
+    return { ...ruleIntent, intent: unlisted || scope === 'general' || !libraryTopic ? 'out_of_domain' : libraryIntent }
+  },
+  async answerGeneral(input, signal) {
+    const result = await localRequest(config.LOCAL_CHAT_PORT, '/v1/chat/completions', {
+      messages: [
+        { role: 'system', content: generalInstruction + ' Write in ' + (languageNames[input.language] || 'English') + '.' },
+        { role: 'user', content: JSON.stringify(input) },
+      ],
+      max_tokens: 600, temperature: config.AI_TEMPERATURE,
+    }, signal)
+    return generalAnswer.parse({ answer: result.choices?.[0]?.message?.content })
+  },
   async embed(text, { document = false, title, signal } = {}) {
     const task = document ? 'search_document: ' : 'search_query: '
     const result = await localRequest(config.LOCAL_EMBED_PORT, '/v1/embeddings', {

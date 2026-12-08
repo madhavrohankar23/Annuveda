@@ -15,6 +15,7 @@ const chatLimit = rateLimit({
   message: { error: { code: 'rate_limited', message: 'Please wait a moment before submitting another question.' } },
 })
 const titles = z.string().trim().min(1).max(120)
+const completedStatuses = ['grounded', 'general_answer']
 const owned = (userId, id) => ({ _id: id, userId, deletedAt: null })
 const asConversation = ({ _id, title, selectedBookIds, updatedAt }) => ({ id: String(_id), title, selectedBookIds, updatedAt })
 const asTurn = message => ({
@@ -44,7 +45,7 @@ chatRoutes.post('/query', chatLimit, async (req, res) => {
   if (retry && (retry.user.content !== input.query || (input.conversationId && String(retry.conversationId) !== input.conversationId))) {
     throw new HttpError(409, 'retry_conflict', 'Retry the original question in its conversation.')
   }
-  if (retry?.assistant.responseMetadata.retrievalStatus === 'grounded') return res.json(asTurn(retry))
+  if (retry && completedStatuses.includes(retry.assistant.responseMetadata.retrievalStatus)) return res.json(asTurn(retry))
   const conversationId = input.conversationId || retry?.conversationId
   const conversation = conversationId && await Conversation.findOne(owned(userId, conversationId)).lean()
   if (conversationId && !conversation) throw missing('Conversation')
@@ -65,7 +66,7 @@ chatRoutes.post('/query', chatLimit, async (req, res) => {
     })
     controller.signal.throwIfAborted()
     if (!userId) return res.json({
-      ...responseMetadata, conversationId: null, messageId: null, query: input.query, requestedBookIds: activeInput.bookIds,
+      ...responseMetadata, conversationId: null, messageId: null, query: input.query, requestedBookIds: activeInput.bookIds, selectedPassageId: activeInput.passageId,
     })
     if (!await User.exists({ _id: userId })) throw missing('Account')
     const record = conversation || await Conversation.create({
@@ -80,7 +81,7 @@ chatRoutes.post('/query', chatLimit, async (req, res) => {
     let message
     try {
       message = retry ? await Message.findOneAndUpdate({
-        _id: retry._id, userId, 'assistant.responseMetadata.retrievalStatus': { $ne: 'grounded' },
+        _id: retry._id, userId, 'assistant.responseMetadata.retrievalStatus': { $nin: completedStatuses },
       }, { requestId, assistant }, { returnDocument: 'after' }).lean() || await ownedMessage(userId, retry._id)
         : await Message.create({
           userId, conversationId: record._id, requestId, assistant, selectedBookIds: activeInput.bookIds,

@@ -2,7 +2,7 @@
 
 **Ancient Wisdom. Modern Understanding.**
 
-Anuvada is an intent-aware reading room for philosophical texts. Ask about a personal dilemma, a concept, a chapter, or a comparison. Anuvada retrieves authentic passages from a selected edition, shows the source first, and adds a separate, cited interpretation when Gemini is available.
+Anuvada is a reading room for questions about books, philosophical ideas, and everyday dilemmas. With local AI or Gemini enabled, you can also ask a general question or name a book outside the collection. Each turn displays your question and answer together. Library interpretations cite the retrieved edition. Answers drawn from model knowledge are labeled **General answer**.
 
 Broad language models can misquote philosophical texts and blend traditions. Anuvada limits the evidence by book, retrieves exact references where possible, and checks every generated citation against the retrieved passage IDs. Quotations come directly from MongoDB. Citation checks establish traceability. A generated interpretation can still misread a passage.
 
@@ -116,6 +116,6 @@ The 14-case local evaluation measured **14/14 intent classifications**, **14/14 
 
 The test suite covers authentication, permissions, exact references, hybrid fusion, source boundaries, citation verification, failover, persistence, bookmarks, and administration. Run `npm run check:ai` with the local models running to verify live grounded answers, semantic retrieval, and saved explanations. Use `npm run evaluate -- --live --verbose` for a larger evaluation against the configured provider. Gemini, Atlas indexing, and hosted deployment require separate cloud configuration and verification.
 
-Local live verification used real model inference and MongoDB across five cases. It passed exact verse lookup, a follow-up grounded in the same verse, hybrid conceptual retrieval, a two-book comparison, and an unsupported question. The run also saved and retrieved a generated explanation and confirmed the two-turn conversation persisted. The four generated answers took about 12–29 seconds on the test machine.
+The live AI check covers an exact verse, a follow-up on that verse, hybrid conceptual retrieval, a two-book comparison, a question about *The Hobbit*, and a general factual question. It also checks that signed-in readers can reopen their questions with the original answers.
 
 The starter library contains selected passages and chapters. English is the source translation language. Hindi, Spanish, and French are configurable for generated interpretations. Local keyword relevance varies by wording. A larger independently annotated corpus and multilingual retrieval evaluation would improve coverage.

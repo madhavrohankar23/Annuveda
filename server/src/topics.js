@@ -71,7 +71,6 @@ export function withoutBookNames(query, books) {
 }
 const comparisonPattern = /\b(?:compar(?:e|ison|ing)|contrast|versus|vs\.?|difference(?:s)? between|similarities between)\b|तुलना/iu
 const outside = /\b(?:weather|forecast|stock price|bitcoin|debug|javascript|python code|programming|sports score|football|pancake|recipe|cryptocurrency|capital of|election results|medical diagnosis|tax return)\b/iu
-const unsupportedBooks = /\b(?:upanishads?|meditations by marcus aurelius|marcus aurelius|yoga sutras?|pat[aā]njali|bible|qur.?an|torah|epictetus)\b/iu
 export function fallbackIntent(question, books, { bookIds = [], passageId } = {}) {
   const named = mentions(question, books)
   const subject = withoutBookNames(question, books)
@@ -79,7 +78,7 @@ export function fallbackIntent(question, books, { bookIds = [], passageId } = {}
   const comparisonRequested = comparisonPattern.test(question)
     || (named.length > 1 && /\b(?:both|and|differ|each|across)\b/i.test(question))
   const reference = parseReference(question)
-  const out = outside.test(subject) || unsupportedBooks.test(subject)
+  const out = !named.length && outside.test(subject)
   let intent = 'problem_oriented'
   if (out) intent = 'out_of_domain'
   else if (comparisonRequested) intent = 'comparative'

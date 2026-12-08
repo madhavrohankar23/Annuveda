@@ -74,10 +74,20 @@ try {
   const comparison = await ask('Compare desire in the Bhagavad Gita and Dhammapada.')
   checkGrounding(comparison)
   assert.deepEqual(comparison.interpretations.map(entry => entry.bookId), ['bhagavad_gita', 'dhammapada'])
-  const unsupported = await ask('What is tomorrow’s weather forecast?')
-  assert.equal(unsupported.retrievalStatus, 'insufficient_context')
-  assert.equal(unsupported.sources.length, 0)
-  console.log('Live answer generation, retrieval, citations, follow-ups, saved answers, and persistence passed.')
+  for (const [query, expected] of [
+    ['How does Tolkien portray courage in The Hobbit?', /bilbo/i],
+    ['What is the capital of France?', /paris/i],
+  ]) {
+    const general = await ask(query)
+    assert.equal(general.query, query)
+    assert.equal(general.retrievalStatus, 'general_answer')
+    assert.match(general.explanation, expected)
+    assert.deepEqual(general.sources, [])
+    assert.deepEqual(general.citedPassageIds, [])
+    const { data } = await api('/chat/conversations/' + general.conversationId)
+    assert.deepEqual(data.messages.map(message => message.content), [query, general.explanation])
+  }
+  console.log('Cited interpretations, general answers, follow-ups, bookmarks, and conversation history passed.')
 } finally {
   if (session) await api('/auth/account', { method: 'DELETE', body: { password } })
 }

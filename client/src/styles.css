@@ -308,6 +308,7 @@ input[type=checkbox] { accent-color:var(--green) }
 .interpretation h3,.interpretation h4 { margin:8px 0 }
 .interpretation p,.interpretation ul,.interpretation ol { color:var(--soft-ink); margin:6px 0 }
 .interpretation ul,.interpretation ol { padding-left:20px }
+.interpretation pre { white-space:pre-wrap; overflow-wrap:anywhere }
 .interpretation ul { list-style:disc }
 .interpretation ol { list-style:decimal }
 .reflection { margin-top:16px; padding:11px 16px; background:var(--wash); border-radius:4px }

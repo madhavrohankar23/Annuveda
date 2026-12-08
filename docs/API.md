@@ -56,7 +56,9 @@ Abbreviated example from retrieval-only mode:
 }
 ```
 
-Sources include the exact `quote`, license, translator, edition, source URL, and original text where available. For a grounded turn, every `interpretations` entry contains `bookId`, `text`, and `citations`. The optional reflection has its own citations. Status values are `grounded`, `retrieval_only`, and `insufficient_context`. Modes are `exact`, `keyword`, `hybrid`, `keyword_fallback`, and `none`. A hybrid result reports `vectorEngine` as `local` or `atlas`.
+Every turn includes the reader's original `query`. With AI enabled, questions about other books or general topics can return `retrievalStatus: "general_answer"`. The answer is in `explanation`, both `sources` and `citedPassageIds` are empty, and `libraryReason` records why the answer used general knowledge.
+
+Other statuses are `grounded`, `retrieval_only`, and `insufficient_context`. Sources include the exact `quote`, license, translator, edition, source URL, and original text where available. For a grounded turn, every `interpretations` entry contains `bookId`, `text`, and `citations`. The optional reflection has its own citations. Modes are `exact`, `keyword`, `hybrid`, `keyword_fallback`, and `none`. A hybrid result reports `vectorEngine` as `local` or `atlas`.
 
 ## Saved items, feedback, and administration
 
